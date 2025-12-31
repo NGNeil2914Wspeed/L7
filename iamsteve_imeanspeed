@@ -1,0 +1,37 @@
+def getint(question):
+    while True:
+        try:
+            a = int(input(question))
+            return a
+        except ValueError as e:
+            print (f"{e}\nPlease enter a whole number")
+
+speed1 = getint("I")
+speed2 = getint("AM")
+speed3 = getint("STEVEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE")
+
+average = (speed1+speed2+speed3)/3
+a = True
+while a:
+   if speed1 < speed3 and speed2:
+       print ("The slowest speed is speed1")
+   elif speed2 < speed3 and speed1:
+       print ("Speed2 is the slowest")
+   elif speed3 < speed2 and speed1:
+       print ("Speed3 is the slowest")
+   else:
+       print ("All speeds are equal")
+       a = False
+   if (speed3 < speed1 < speed2 or speed2 < speed1 < speed3):
+       print ("Speed1 is mid")
+   elif (speed3 < speed2 < speed1 or speed1 < speed2 < speed3):
+       print ("Speed2 is mid")
+   else:
+       print ("Speed3 is mid")
+   if (speed1 > speed2 and speed3):
+       print ("Speed1 is the fastest")
+   elif (speed2 > speed1 and speed3):
+       print ('Speed2 is the fastest')
+   else:
+       print ("Speed3 is the fastest")
+   a = False
